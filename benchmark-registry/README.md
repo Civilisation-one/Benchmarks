@@ -1,0 +1,14 @@
+# Benchmark registry
+
+This registry tracks specification and execution status. **PLANNED** means not yet executed.
+
+| ID | Track | Purpose | Status |
+|---|---|---|---|
+| BENCH-REF-001 | NIST CODATA reference constants | Check numerical values, units, significant figures, and uncertainty propagation against CODATA reference data. | PLANNED |
+| BENCH-SR-001 | CP3 symbolic regression | Reproduce selected public symbolic-regression benchmark tasks and compare against declared baselines. | PLANNED |
+| BENCH-COSMO-001 | Cosmology symbolic regression | Evaluate candidate equations on documented cosmological observations with held-out validation. | PLANNED |
+| BENCH-AI-SNQ-001 | SNQ system evaluation | Evaluate a precisely identified SNQ implementation against task-specific baselines. | BLOCKED: implementation identity/specification required |
+
+## Promotion rule
+
+A track may move from PLANNED to SPECIFIED only when its data, targets, baselines, metrics, split rules, and acceptance criteria are documented. It may move to EXECUTED only when a complete run record and artefacts exist. Independent review is recorded separately.
