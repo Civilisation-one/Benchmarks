@@ -1,0 +1,44 @@
+# Civilisation.One Benchmarks
+
+Independent, reproducible benchmark infrastructure for scientific models, symbolic regression, and AI systems.
+
+## Purpose
+
+This repository defines controlled evaluations in which methods receive the same declared inputs, are scored against explicit targets and baselines, and produce auditable results. It is designed to distinguish predictive performance from explanatory recovery, implementation quality, and claims about physical reality.
+
+## Initial programme
+
+1. **NIST reference constants** — validate units, significant figures, uncertainty handling, and numerical pipelines against published CODATA values. This is a reference-data and software-validation track, not a test of a new physical theory.
+2. **CP3 symbolic-regression benchmarks** — reproduce established symbolic-regression tasks and compare candidate methods against published or supplied baselines using identical data and splits.
+3. **Cosmology** — evaluate symbolic models on documented cosmological datasets with explicit observables, uncertainties, train/validation/test partitions, and established reference equations.
+4. **SNQ evaluation** — reserve a track for the SNQ system once its exact implementation, version, objective, and execution environment are identified. No performance claim is made before a reproducible run.
+5. **Reproducibility and independent verification** — preserve source provenance, immutable run configurations, seeds, environment details, raw outputs, metrics, and review records.
+
+## Evaluation principles
+
+- Same data, target, preprocessing, and permitted information for every compared method.
+- Baselines and metrics are declared before evaluation.
+- Test data are not used for model selection or tuning.
+- Report units, denominators, uncertainty, sample sizes, and exclusions.
+- Separate equation recovery, predictive accuracy, complexity, runtime, and robustness.
+- Label results **PASS**, **FAIL**, or **INCONCLUSIVE** against predeclared criteria.
+- A result is not evidence of physical truth merely because a model fits a dataset.
+- No benchmark result is accepted without a reproducible run record and accessible artefacts.
+
+## Repository map
+
+- `GOVERNANCE.md` — benchmark governance and claim boundaries.
+- `benchmark-registry/` — registry of benchmark tracks and their status.
+- `scientific/` — reference constants, symbolic regression, and cosmology.
+- `ai/` — AI-system evaluation tracks, including the reserved SNQ track.
+- `protocols/` — common execution and reporting requirements.
+- `results/` — run records and result summaries.
+- `reproducibility/` — environment and provenance specifications.
+
+## Status
+
+This repository is being established. A directory or protocol marked **PLANNED** is not evidence that its benchmark has been executed. Results will be added only after the corresponding data, code, baseline, and run artefacts are available.
+
+## Contributing
+
+Proposals should include the research question, dataset and licence, target definition, baseline, metrics, leakage controls, uncertainty treatment, and a reproducible execution plan. See [GOVERNANCE.md](GOVERNANCE.md).
