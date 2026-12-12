@@ -50,7 +50,7 @@ Parameters: alpha=0.2, beta=0.7, c0=1, initial state=(-1, 0.25, 1.5), tolerance=
 - All eight numerical acceptance checks passed.
 - Three unit tests passed.
 
-See [the machine-readable run record](../results/E001-C-run-001.json).
+See [the machine-readable run record](results/E001-C-run-001.json).
 
 ## Interpretation and limitations
 
