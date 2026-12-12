@@ -1,0 +1,136 @@
+{
+  "experiment": "TLT-BENCH-E001-C",
+  "model": "three-node state-dependent interaction-network metric",
+  "status": "EXECUTED_LOCAL_NUMERICAL_DEMONSTRATION",
+  "interpretation_limit": "A pass validates this chosen graph model and numerical implementation only; it does not establish physical space-time emergence or derive the model from Thin Line Theory.",
+  "parameters": {
+    "alpha": 0.2,
+    "beta": 0.7,
+    "c0": 1,
+    "initial_state": [
+      -1,
+      0.25,
+      1.5
+    ],
+    "max_steps": 200,
+    "convergence_tolerance": 1e-12,
+    "perturbation_amplitude": 0.8
+  },
+  "consensus": {
+    "iterations": 31,
+    "state": [
+      0.24999999999942354,
+      0.25,
+      0.2500000000005765
+    ],
+    "conductances_upper_triangle": [
+      1,
+      1,
+      1
+    ],
+    "laplacian_eigenvalues": [
+      -1.1102230246251565e-16,
+      3,
+      3
+    ],
+    "metric": {
+      "distances_01_02_12": [
+        0.816496580927726,
+        0.8164965809277259,
+        0.8164965809277259
+      ],
+      "minimum_distance": 0.8164965809277259,
+      "maximum_distance": 0.816496580927726,
+      "minimum_triangle_slack": 0.8164965809277258,
+      "symmetric": true,
+      "zero_diagonal": true,
+      "strictly_positive_off_diagonal": true
+    }
+  },
+  "initial": {
+    "state": [
+      -1,
+      0.25,
+      1.5
+    ],
+    "conductances_upper_triangle": [
+      0.33495804292529496,
+      0.012588142242433998,
+      0.33495804292529496
+    ],
+    "laplacian_eigenvalues": [
+      -1.1579349626375952e-16,
+      0.36013432741016305,
+      1.0048741287758847
+    ],
+    "metric": {
+      "distances_01_02_12": [
+        1.6973788950630617,
+        2.3565829870580184,
+        1.6973788950630615
+      ],
+      "minimum_distance": 1.6973788950630615,
+      "maximum_distance": 2.3565829870580184,
+      "minimum_triangle_slack": 1.0381748030681046,
+      "symmetric": true,
+      "zero_diagonal": true,
+      "strictly_positive_off_diagonal": true
+    }
+  },
+  "fixed_conductance_control": {
+    "conductances_upper_triangle": [
+      1,
+      1,
+      1
+    ],
+    "metric_distances": [
+      0.816496580927726,
+      0.8164965809277259,
+      0.8164965809277259
+    ]
+  },
+  "perturbation": {
+    "state": [
+      1.0499999999994236,
+      0.25,
+      0.2500000000005765
+    ],
+    "distances_after": [
+      0.985931994583488,
+      0.9859319945833639,
+      0.8705688947286133
+    ],
+    "recovery_iterations": 30,
+    "recovered_state": [
+      0.24999999999942354,
+      0.25,
+      0.2500000000005765
+    ],
+    "recovered_distances": [
+      0.816496580927726,
+      0.8164965809277259,
+      0.8164965809277259
+    ]
+  },
+  "checks": {
+    "initial_graph_connected": true,
+    "consensus_graph_connected": true,
+    "initial_metric_axioms_numerically_pass": true,
+    "consensus_metric_axioms_numerically_pass": true,
+    "nondegenerate_at_consensus": true,
+    "perturbation_changes_metric": true,
+    "recovery_returns_to_consensus_metric": true,
+    "state_dependent_metric_differs_from_initial_metric": true
+  },
+  "overall_numerical_status": "PASS",
+  "test_suite": {
+    "tests": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  "environment": {
+    "python": "3.x (local runtime)",
+    "numpy": "installed NumPy (exact environment metadata not retained in archived record)",
+    "execution": "local Python numerical run"
+  }
+}
