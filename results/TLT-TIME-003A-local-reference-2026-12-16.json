@@ -1,0 +1,64 @@
+{
+  "benchmark": "TLT-TIME-003A",
+  "model": "one-dimensional harmonic oscillator",
+  "status": "LOCAL_REFERENCE_EXECUTION",
+  "method": "velocity-Verlet",
+  "execution_note": "Reference equations and integration routine evaluated locally in Python; this record is not a GitHub Actions/CI run or independent reproduction.",
+  "config_family": {
+    "mass": 1,
+    "omega": 1,
+    "x0": 1,
+    "p0": 0,
+    "total_time": 100
+  },
+  "convergence_sweep": [
+    {
+      "dt": 0.04,
+      "steps": 2500,
+      "relative_energy_error": 0.00010024198607305745,
+      "x_abs_error": 0.0033571842336540536,
+      "p_abs_error": 0.005861172418826666,
+      "reversal_x_error": 1.5543122344752192e-15,
+      "reversal_p_error": 4.40619762898109e-16
+    },
+    {
+      "dt": 0.02,
+      "steps": 5000,
+      "relative_energy_error": 0.000025495195760893985,
+      "x_abs_error": 0.0008427825514799592,
+      "p_abs_error": 0.00146321249651149,
+      "reversal_x_error": 1.2212453270876722e-15,
+      "reversal_p_error": 1.7399276464047375e-15
+    },
+    {
+      "dt": 0.01,
+      "steps": 10000,
+      "relative_energy_error": 0.000006401059237770568,
+      "x_abs_error": 0.00021091319555999188,
+      "p_abs_error": 0.00036567263644793346,
+      "reversal_x_error": 2.220446049250313e-16,
+      "reversal_p_error": 9.194034422677078e-17
+    },
+    {
+      "dt": 0.005,
+      "steps": 20000,
+      "relative_energy_error": 0.0000016019699982106061,
+      "x_abs_error": 0.00005274189079496061,
+      "p_abs_error": 0.00009140999661327864,
+      "reversal_x_error": 3.552713678800501e-15,
+      "reversal_p_error": 8.083811398051921e-16
+    }
+  ],
+  "observed_position_error_order_per_halving": [
+    1.994,
+    2.003,
+    1.999
+  ],
+  "assessment": {
+    "reference_behaviour": "Consistent with second-order convergence of velocity-Verlet over this tested interval.",
+    "energy": "Relative energy error decreases by approximately a factor of four when dt is halved.",
+    "reversal": "Return errors are at floating-point roundoff scale for this symmetric integrator.",
+    "acceptance": "INCONCLUSIVE pending preregistered tolerances, execution of committed source in the target environment, and independent reproduction."
+  },
+  "interpretation": "Conventional classical-mechanics reference only; no TLT-specific prediction tested."
+}
