@@ -1,6 +1,6 @@
 # TLT-TIME-003A — Harmonic oscillator reference
 
-**Implementation status:** source added; execution and independent reproduction pending.  
+**Implementation status:** source added; local reference calculations recorded; target-environment execution and independent reproduction pending.  
 **Scientific status:** conventional classical-mechanics reference, not a TLT prediction.
 
 ## Run
@@ -39,9 +39,15 @@ The reversal check evolves forward, reverses momentum, and evolves forward again
 - This test does not derive a TLT clock, a TLT action, or a new conserved generator.
 - No numerical result should be promoted to a scientific claim without preserving the emitted JSON, source commit, runtime version, and independent reproduction.
 
+## Local reference calculation (2026-12-16)
+
+A local calculation of the same velocity-Verlet equations was performed over a fixed elapsed interval of 100 model-time units. The step sizes were 0.04, 0.02, 0.01, and 0.005. Halving the step reduced position error by approximately a factor of four, consistent with second-order convergence. Relative energy error also decreased by approximately a factor of four. Time-reversal return errors were at floating-point roundoff scale for this symmetric integrator.
+
+The numerical record is [`results/TLT-TIME-003A-local-reference-2026-12-16.json`](../../results/TLT-TIME-003A-local-reference-2026-12-16.json). This was a local reference calculation, not a GitHub Actions/CI run or independent reproduction. Formal acceptance remains **INCONCLUSIVE** until tolerances are preregistered and the committed script is executed in the target environment.
+
 ## Next stages
 
-1. Execute and preserve a baseline run.
-2. Add convergence checks across multiple time steps.
-3. Add the mixing/coarse-graining reference.
-4. Add the quantum subsystem and relational-clock reference.
+1. Execute the committed source in the target environment and preserve its raw output.
+2. Add the mixing/coarse-graining reference.
+3. Add the quantum subsystem and relational-clock reference.
+4. Arrange independent reproduction.
