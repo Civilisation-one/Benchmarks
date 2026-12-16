@@ -8,6 +8,7 @@ This registry tracks specification and execution status. **PLANNED** means not y
 | BENCH-SR-001 | CP3 symbolic regression | Reproduce selected public symbolic-regression benchmark tasks and compare against declared baselines. | PLANNED |
 | BENCH-COSMO-001 | Cosmology symbolic regression | Evaluate candidate equations on documented cosmological observations with held-out validation. | PLANNED |
 | BENCH-AI-SNQ-001 | SNQ system evaluation | Evaluate a precisely identified SNQ implementation against task-specific baselines. | BLOCKED: implementation identity/specification required |
+| TLT-TIME-003 | Relational clock and arrow of time | Test reversible dynamics, mixing, global/reduced entropy, clock reversal, initial macrostates, internal clocks, and candidate generators. | DRAFT: protocol added; implementation and run artefacts pending |
 
 ## Promotion rule
 
