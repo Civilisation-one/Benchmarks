@@ -1,0 +1,77 @@
+{
+  "benchmark_id": "TLT-TIME-003B",
+  "status": "LOCAL_REFERENCE_EXECUTION",
+  "model": "one-dimensional free streaming on a unit-periodic ring",
+  "seed": 20261216,
+  "particle_count": 50000,
+  "initial_position_support": [
+    0,
+    0.25
+  ],
+  "velocity_support": [
+    -0.5,
+    0.5
+  ],
+  "spatial_coarse_graining": {
+    "bins": 32,
+    "partition": "equal-width bins on [0, 1)",
+    "entropy_definition": "H = -sum_i p_i ln(p_i), in nats"
+  },
+  "observations": [
+    {
+      "steps": 0,
+      "spatial_coarse_entropy_nats": 2.07942372435472,
+      "occupied_spatial_bins": 8
+    },
+    {
+      "steps": 1,
+      "spatial_coarse_entropy_nats": 3.46534779206963,
+      "occupied_spatial_bins": 32
+    },
+    {
+      "steps": 2,
+      "spatial_coarse_entropy_nats": 3.465564840202708,
+      "occupied_spatial_bins": 32
+    },
+    {
+      "steps": 4,
+      "spatial_coarse_entropy_nats": 3.4653211762855194,
+      "occupied_spatial_bins": 32
+    },
+    {
+      "steps": 8,
+      "spatial_coarse_entropy_nats": 3.4654644201721454,
+      "occupied_spatial_bins": 32
+    },
+    {
+      "steps": 16,
+      "spatial_coarse_entropy_nats": 3.46539720674358,
+      "occupied_spatial_bins": 32
+    },
+    {
+      "steps": 32,
+      "spatial_coarse_entropy_nats": 3.4653393227573934,
+      "occupied_spatial_bins": 32
+    }
+  ],
+  "reversal": {
+    "steps_forward": 32,
+    "steps_after_velocity_reversal": 32,
+    "max_periodic_position_return_error": 2.6645352591003757e-15,
+    "max_velocity_reversal_error": 0
+  },
+  "information_accounting": {
+    "equal_weight_particle_label_entropy_nats": 10.819778284410283,
+    "interpretation": "Particle identities and exact sampled microstate are retained by the bijective map; this discrete bookkeeping quantity is not continuum Gibbs entropy.",
+    "continuum_statement": "The corresponding incompressible Hamiltonian flow preserves fine-grained phase-space density and fine-grained Gibbs entropy under Liouville evolution."
+  },
+  "interpretation_limits": [
+    "Spatial marginal entropy is resolution-dependent and is not the full phase-space entropy.",
+    "The rise is an outcome for this declared initial ensemble, seed, partition, and observation window; it is not a universal monotonicity theorem.",
+    "The model is non-interacting free streaming, not an interacting gas or a derivation of TLT.",
+    "A coarse observer loses access to correlations; the underlying reversible dynamics do not destroy them.",
+    "Local execution of the reference algorithm does not establish CI execution or independent reproduction."
+  ],
+  "acceptance": "INCONCLUSIVE",
+  "execution_note": "Local execution of the reference algorithm in the analysis environment; committed source has not yet been executed in GitHub Actions or independently reproduced."
+}
