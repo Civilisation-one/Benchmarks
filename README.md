@@ -13,6 +13,7 @@ This repository defines controlled evaluations in which methods receive the same
 3. **Cosmology** — evaluate symbolic models on documented cosmological datasets with explicit observables, uncertainties, train/validation/test partitions, and established reference equations.
 4. **SNQ evaluation** — reserve a track for the SNQ system once its exact implementation, version, objective, and execution environment are identified. No performance claim is made before a reproducible run.
 5. **Reproducibility and independent verification** — preserve source provenance, immutable run configurations, seeds, environment details, raw outputs, metrics, and review records.
+6. **Epistemic Integrity Architecture (C1-EIA-001)** — test provenance, record integrity, claim versioning, evidence/publication separation, human authorization boundaries, artifact availability, and reviewer-collusion safeguards. The initial EIA-DLT suite is a reference model, not a production-ledger certification.
 
 ## Evaluation principles
 
@@ -24,6 +25,7 @@ This repository defines controlled evaluations in which methods receive the same
 - Label results **PASS**, **FAIL**, or **INCONCLUSIVE** against predeclared criteria.
 - A result is not evidence of physical truth merely because a model fits a dataset.
 - No benchmark result is accepted without a reproducible run record and accessible artefacts.
+- Cryptographic integrity is not scientific validity; publication is not verification; ledger state does not grant execution authority.
 
 ## Repository map
 
@@ -32,12 +34,14 @@ This repository defines controlled evaluations in which methods receive the same
 - `scientific/` — reference constants, symbolic regression, and cosmology.
 - `ai/` — AI-system evaluation tracks, including the reserved SNQ track.
 - `protocols/` — common execution and reporting requirements.
+- `epistemic-integrity/` — C1-EIA-001 specification, EIA-DLT test catalogue, executable reference-model tests, and suite manifest.
+- `.github/workflows/eia-dlt.yml` — CI execution of the EIA-DLT reference-model tests.
 - `results/` — run records and result summaries.
 - `reproducibility/` — environment and provenance specifications.
 
 ## Status
 
-This repository is being established. A directory or protocol marked **PLANNED** is not evidence that its benchmark has been executed. Results will be added only after the corresponding data, code, baseline, and run artefacts are available.
+This repository is being established. A directory or protocol marked **PLANNED** is not evidence that its benchmark has been executed. Results will be added only after the corresponding data, code, baseline, and run artefacts are available. The EIA-DLT reference-model tests do not establish production ledger security or scientific truth.
 
 ## Contributing
 

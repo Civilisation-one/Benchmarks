@@ -1,0 +1,30 @@
+name: EIA-DLT reference tests
+
+on:
+  pull_request:
+    paths:
+      - "epistemic-integrity/**"
+      - ".github/workflows/eia-dlt.yml"
+  push:
+    branches:
+      - main
+      - "feature/eia-dlt-acceptance-tests"
+    paths:
+      - "epistemic-integrity/**"
+      - ".github/workflows/eia-dlt.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  eia-dlt-reference-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run EIA-DLT reference-model tests
+        run: python -m unittest discover -s epistemic-integrity -p 'test_*.py' -v

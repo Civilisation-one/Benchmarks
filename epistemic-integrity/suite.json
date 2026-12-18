@@ -1,0 +1,20 @@
+{
+  "suite": "C1-EIA-001",
+  "subsuite": "EIA-DLT",
+  "version": "0.1",
+  "status": "PROPOSED_REFERENCE_MODEL",
+  "tests": [
+    "EIA-DLT-01",
+    "EIA-DLT-02",
+    "EIA-DLT-03",
+    "EIA-DLT-04",
+    "EIA-DLT-05",
+    "EIA-DLT-06",
+    "EIA-DLT-07",
+    "EIA-DLT-08"
+  ],
+  "runtime": "Python >=3.10",
+  "dependencies": [],
+  "command": "python -m unittest discover -s epistemic-integrity -p 'test_*.py' -v",
+  "production_integration_verified": false
+}
