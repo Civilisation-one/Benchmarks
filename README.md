@@ -14,7 +14,7 @@ This repository defines controlled evaluations in which methods receive the same
 4. **SNQ evaluation** — reserve a track for the SNQ system once its exact implementation, version, objective, and execution environment are identified. No performance claim is made before a reproducible run.
 5. **Reproducibility and independent verification** — preserve source provenance, immutable run configurations, seeds, environment details, raw outputs, metrics, and review records.
 6. **Epistemic Integrity Architecture (C1-EIA-001)** — test provenance, record integrity, claim versioning, evidence/publication separation, human authorization boundaries, artifact availability, and reviewer-collusion safeguards. The initial EIA-DLT suite is a reference model, not a production-ledger certification.
-7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. Its reported 1+1D Gaussian entropy calibration matches the fixed-physical-length coefficient and periodic finite-size chord dependence up to an additive constant. The 3+1D and smoothed-cone work remains open; the gravity hypothesis is unproven.
+7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. Its reported 1+1D Gaussian entropy calibration matches the fixed-physical-length coefficient and periodic finite-size chord dependence up to an additive constant. The 3+1D and smoothed-cone work remains open; the gravity hypothesis is unproven.\n8. **C1-TLT-REL-001** — test whether specified relational graph sequences recover continuous metric, topological, spectral, curvature, and field-energy structures under controlled scaling. The protocol is proposed and not run; it does not claim that physical spacetime or time has been derived.
 
 ## Evaluation principles
 
@@ -33,7 +33,7 @@ This repository defines controlled evaluations in which methods receive the same
 - `GOVERNANCE.md` — benchmark governance and claim boundaries.
 - `benchmark-registry/` — registry of benchmark tracks and their status.
 - `scientific/` — reference constants, symbolic regression, cosmology, and C1-INFO-GRAV-005.
-- `scientific/C1-INFO-GRAV-005/B3a-REL-001-PROTOCOL.md` — frozen relative heat-kernel comparison protocol; execution has not started.
+- `scientific/C1-INFO-GRAV-005/B3a-REL-001-PROTOCOL.md` — frozen relative heat-kernel comparison protocol; execution has not started.\n- `scientific/C1-TLT-REL-001/README.md` — proposed relational-to-continuum benchmark protocol; not run.
 - `ai/` — AI-system evaluation tracks, including the reserved SNQ track.
 - `protocols/` — common execution and reporting requirements.
 - `epistemic-integrity/` — C1-EIA-001 specification, EIA-DLT test catalogue, executable reference-model tests, and suite manifest.
