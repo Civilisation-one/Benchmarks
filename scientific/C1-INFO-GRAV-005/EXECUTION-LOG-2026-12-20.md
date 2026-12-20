@@ -67,18 +67,31 @@ consistent at the displayed precision with the \(c=1\) interval prediction \(\al
 
 The coefficient is reported stable to the displayed precision while the absolute entropy depends on \(m\).
 
-**Status:** 1+1D prototype STABILISED; B1b coefficient CALIBRATED AT REPORTED PRECISION. Full systematic validation remains conditional on total-system-size, boundary-condition, numerical-precision, fit-residual, and raw-spectrum checks. B1c finite-size chord-formula test remains OPEN.
+**Status:** B1b CALIBRATED AT REPORTED PRECISION. The 1+1D prototype is reported stabilised. Remaining systematic checks include total-system-size, boundary-condition, numerical-precision, fit-residual, and raw-spectrum checks.
 
-The canonical periodic-chain expression to test in B1c is
+### B1c — periodic finite-size chord formula
+
+Reported parameters: \(N=128\), \(a=1\), \(m=10^{-6}\), with subsystem fraction \(L_A/L_{\rm sys}\) varied.
+
+| Fraction | Reported \(S_{\rm num}\) | CFT term without \(s_0\) | Difference \(\Delta\) |
+|---:|---:|---:|---:|
+| 0.1 | 5.7456 | 0.8235 | 4.9221 |
+| 0.2 | 5.9739 | 1.0518 | 4.9221 |
+| 0.3 | 6.0849 | 1.1627 | 4.9221 |
+| 0.4 | 6.1406 | 1.2185 | 4.9221 |
+| 0.5 | 6.1579 | 1.2358 | 4.9221 |
+
+The reported difference is constant to four decimal places across the tested fractions. Thus the reported data match the periodic CFT chord dependence up to an additive, regulator/model-dependent constant:
 
 \[
-S_A=\frac{c}{3}\ln\left[
+S_A=\frac13\ln\left[
 \frac{L_{\rm sys}}{\pi a}
 \sin\left(\frac{\pi L_A}{L_{\rm sys}}\right)
-\right]+s_0+\cdots.
+\right]+s_0,
+\qquad s_0\approx4.9221.
 \]
 
-The exact boundary conditions and subsystem geometry must match the formula used.
+**Status:** B1c MATCHED (researcher-reported), up to additive constant. This supports the finite-size shape dependence for the tested setup; it does not independently establish the continuum limit or eliminate finite-size, mass, boundary-condition, and fitting systematics. Raw outputs and fit residuals should be retained for full auditability.
 
 ## 3. A2 — smoothed-cone expansion
 
@@ -86,10 +99,15 @@ The statistical-entropy versus geometric-replica distinction and the possibility
 
 **Status:** OPEN. Explicit smoothed-cone coefficients, smoothing-profile dependence, replica derivatives, and controlled sharp-cone limit have not been supplied.
 
-## 4. A4–A9
+## 4. Updated work-package ledger
 
-| Work package | Status |
+| Component | Status |
 |---|---|
+| A1 smooth heat-kernel coefficients | Confirmed analytically |
+| B1b fixed physical length | Calibrated at reported precision; \(\alpha\approx1/3\) |
+| B1c finite-size chord formula | Matched up to additive constant |
+| B2 3+1D spherical covariance | OPEN |
+| B3 smoothed-cone expansion | OPEN |
 | A4 statistical/geometric entropy difference | OPEN |
 | A5 3+1D spherical logarithmic coefficient \(-1/90\) | OPEN |
 | A6 displacement one- and two-point functions | OPEN |
@@ -99,8 +117,8 @@ The statistical-entropy versus geometric-replica distinction and the possibility
 
 ## 5. Current conclusion
 
-The reported 1+1D Gaussian prototype is stable and its fixed-physical-length coefficient agrees with the expected \(1/3\) value at the precision shown. This validates an entropy-calculation component only, subject to the remaining systematic controls.
+The reported 1+1D Gaussian method is calibrated against the fixed-physical-length \(c/3=1/3\) coefficient and the periodic finite-size chord dependence up to an additive constant. The latter is a shape-dependence check at the stated finite lattice parameters, not a proof of the continuum limit.
 
-It does not establish the 3+1D spherical entropy coefficient, the displacement response, the replica stress tensor, or an independent gravitational source.
+B2 (3+1D spherical covariance) and B3 (smoothed-cone expansion) can proceed in parallel. The 3+1D universal spherical logarithmic coefficient, displacement response, replica stress tensor, and finite renormalised response remain uncomputed.
 
 No value of \(\lambda\) is justified. The information-gravity hypothesis remains UNPROVEN.
