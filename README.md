@@ -14,6 +14,7 @@ This repository defines controlled evaluations in which methods receive the same
 4. **SNQ evaluation** — reserve a track for the SNQ system once its exact implementation, version, objective, and execution environment are identified. No performance claim is made before a reproducible run.
 5. **Reproducibility and independent verification** — preserve source provenance, immutable run configurations, seeds, environment details, raw outputs, metrics, and review records.
 6. **Epistemic Integrity Architecture (C1-EIA-001)** — test provenance, record integrity, claim versioning, evidence/publication separation, human authorization boundaries, artifact availability, and reviewer-collusion safeguards. The initial EIA-DLT suite is a reference model, not a production-ledger certification.
+7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. The current Case A work is at analytical/numerical calibration stage; the hypothesis is unproven and no additional gravitational source is claimed.
 
 ## Evaluation principles
 
@@ -31,7 +32,7 @@ This repository defines controlled evaluations in which methods receive the same
 
 - `GOVERNANCE.md` — benchmark governance and claim boundaries.
 - `benchmark-registry/` — registry of benchmark tracks and their status.
-- `scientific/` — reference constants, symbolic regression, and cosmology.
+- `scientific/` — reference constants, symbolic regression, cosmology, and C1-INFO-GRAV-005.
 - `ai/` — AI-system evaluation tracks, including the reserved SNQ track.
 - `protocols/` — common execution and reporting requirements.
 - `epistemic-integrity/` — C1-EIA-001 specification, EIA-DLT test catalogue, executable reference-model tests, and suite manifest.
