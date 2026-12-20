@@ -1,7 +1,7 @@
 # C1-INFO-GRAV-005 — Quantum-information response in semiclassical gravity
 
 **Status:** RESEARCH / OPEN  
-**Current phase:** Case A analytical and numerical calibration  
+**Current phase:** Case A calibration; 1+1D Gaussian finite-size checks reported matched  
 **Last updated:** 2026-12-20  
 **Claim status:** The proposed information-gravity contribution is unproven.
 
@@ -77,7 +77,7 @@ The mass-dependent ultraviolet terms must not be mistaken for exponentially supp
 |---|---|---|---|
 | A1 | Smooth heat-kernel coefficients | Correct \(a_0,a_1,a_2\) for \(\xi=1/6\) | Confirmed analytically |
 | A2 | Smoothed-cone heat kernel | Bulk/defect coefficients and controlled limits | Open |
-| A3 | Gaussian covariance entropy | Stable spectrum and controlled continuum limits | 1+1D prototype calibrated; 3+1D open |
+| A3 | Gaussian covariance entropy | Stable spectrum and controlled continuum limits | 1+1D B1b/B1c calibrated at reported precision; 3+1D open |
 | A4 | Statistical/geometric entropy comparison | Explicit contact contribution and scheme accounting | Open |
 | A5 | Spherical universal logarithm | Recover \(-1/90\) without tuning | Open |
 | A6 | Displacement response | One- and two-point functions, including contact terms | Open |
@@ -138,4 +138,4 @@ Nonlocality alone is insufficient: ordinary QFT response functions can be nonloc
 
 Every run must include code revision, environment, dependencies, regulator and boundary conditions, raw outputs, fit model, residuals, uncertainty (including systematic effects), and independent review where feasible. Label outcomes PASS, FAIL, or INCONCLUSIVE against criteria declared before evaluation.
 
-**Current conclusion:** no displacement response, replica stress tensor, or finite independent information-gravity tensor has been evaluated. No additional gravitational source is claimed.
+**Current conclusion:** the reported 1+1D Gaussian method matches both the \(c/3=1/3\) fixed-physical-length coefficient and the periodic finite-size chord dependence up to an additive constant. This is a calibration of the 1+1D entropy calculation only. No displacement response, replica stress tensor, or finite independent information-gravity tensor has been evaluated. No additional gravitational source is claimed.
