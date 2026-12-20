@@ -139,3 +139,26 @@ Nonlocality alone is insufficient: ordinary QFT response functions can be nonloc
 Every run must include code revision, environment, dependencies, regulator and boundary conditions, raw outputs, fit model, residuals, uncertainty (including systematic effects), and independent review where feasible. Label outcomes PASS, FAIL, or INCONCLUSIVE against criteria declared before evaluation.
 
 **Current conclusion:** the reported 1+1D Gaussian method matches both the \(c/3=1/3\) fixed-physical-length coefficient and the periodic finite-size chord dependence up to an additive constant. This is a calibration of the 1+1D entropy calculation only. No displacement response, replica stress tensor, or finite independent information-gravity tensor has been evaluated. No additional gravitational source is claimed.
+
+
+## 10. B3a — product-cone and relative heat-kernel work
+
+The product-cone branch uses
+\[
+K_4(s)=K_\perp(s)K_\Sigma(s),
+\qquad
+ a_2^{\rm local}=\frac1{360}(R_\perp^2+R_\Sigma^2)
+\]
+for the smooth conformal product geometry, up to total derivatives. Since (R_\perp=O(n-1)), the local normal-plane curvature-squared term has zero first replica derivative at (n=1). This is a bulk component result, not a proof that the complete relative (D_2) vanishes.
+
+For the stated smooth product-cone prescription, the conformal first coefficient has (D_1^\Sigma=0) through cancellation of the Laplacian and curvature-potential/contact contributions. The complete result still requires the stated outer-boundary and defect bookkeeping.
+
+Because the normal plane is non-compact, use
+\[
+\Delta a_k(n,\ell)=a_k(n,\ell)-n a_k(1,\ell)
+\]
+with matched finite infrared domain and boundary-condition type. The complete calculation must retain bulk, outer-boundary, total-derivative and defect/localised contributions without double counting.
+
+**B3a-REL-001:** the protocol is frozen in [B3a-REL-001-PROTOCOL.md](B3a-REL-001-PROTOCOL.md). It specifies Gaussian, smooth exponential-tail and compact-support profiles; identical finite domains with Dirichlet and Neumann controls; analytic/numerical derivative checks; separate extraction of (D_2(\ell)) and (Q_2(\ell)); and infrared/resolution/profile comparisons.
+
+**Status: PROTOCOL FROZEN / NOT RUN.** No complete relative coefficient, numerical convergence result, or PASS/FAIL outcome is claimed. B3c order-of-limits analysis and B3b squashed-cone extrinsic-curvature coefficients remain open. No information-response tensor or independent gravitational effect is established.
