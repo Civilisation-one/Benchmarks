@@ -122,3 +122,54 @@ The reported 1+1D Gaussian method is calibrated against the fixed-physical-lengt
 B2 (3+1D spherical covariance) and B3 (smoothed-cone expansion) can proceed in parallel. The 3+1D universal spherical logarithmic coefficient, displacement response, replica stress tensor, and finite renormalised response remain uncomputed.
 
 No value of \(\lambda\) is justified. The information-gravity hypothesis remains UNPROVEN.
+
+
+## 6. B3a — product-cone analytical update and B3a-REL-001 protocol
+
+**Record date:** 2026-12-20  
+**Evidence provenance:** analytical results and protocol decisions supplied and accepted in the research conversation.  
+**Numerical execution:** NOT PERFORMED.
+
+### Established analytical statements
+
+For the product geometry (M_\perp\times\Sigma), the heat trace factorises:
+\[
+K_4(s)=K_\perp(s)K_\Sigma(s).
+\]
+
+For the smooth conformal product geometry, up to total derivatives:
+\[
+a_2^{\rm local}=\frac1{360}(R_\perp^2+R_\Sigma^2).
+\]
+
+At finite smoothing scale, (R_\perp=O(n-1)), so
+\[
+\left.\partial_n R_\perp^2\right|_{n=1}=0.
+\]
+The local normal-plane curvature-squared contribution to the first replica derivative is therefore zero. This does not determine the complete relative coefficient.
+
+For the specified smooth product-cone prescription, the conformal (D_1^\Sigma=0) result follows from cancellation of the Laplacian and curvature-potential/contact contributions. The full relative result still requires explicit outer-boundary and defect bookkeeping.
+
+### Relative prescription
+
+For the non-compact normal plane, define
+\[
+\Delta a_k(n,\ell;R_{\rm IR})
+=a_k(n,\ell;R_{\rm IR})-n a_k(1,\ell;R_{\rm IR}),
+\]
+using the same finite coordinate domain and boundary-condition type. Boundary heat-kernel coefficients, total derivatives and defect/localised terms must be included and separated without double counting.
+
+### B3a-REL-001
+
+The protocol is frozen at [B3a-REL-001-PROTOCOL.md](B3a-REL-001-PROTOCOL.md). It specifies:
+- Gaussian, smooth exponential-tail and compact-support smoothing profiles;
+- identical finite domains with Dirichlet and Neumann outer-boundary controls;
+- explicit boundary heat-kernel contributions;
+- analytic replica differentiation where possible and finite-difference cross-checks;
+- separate extraction of (D_2(\ell)) and (Q_2(\ell));
+- independent infrared-radius, smoothing-scale, resolution, profile and boundary-condition comparisons;
+- the B3c order-of-limits test.
+
+**Status: PROTOCOL FROZEN / NOT RUN.** No numerical result, convergence claim or PASS/FAIL assessment is reported. The complete relative coefficient remains unknown. B3b extrinsic-curvature coefficients and B3c sharp-cone/order-of-limits comparison remain open.
+
+No information-response tensor or independent gravitational effect follows from these heat-kernel results.
