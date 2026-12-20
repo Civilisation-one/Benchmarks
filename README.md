@@ -14,7 +14,7 @@ This repository defines controlled evaluations in which methods receive the same
 4. **SNQ evaluation** — reserve a track for the SNQ system once its exact implementation, version, objective, and execution environment are identified. No performance claim is made before a reproducible run.
 5. **Reproducibility and independent verification** — preserve source provenance, immutable run configurations, seeds, environment details, raw outputs, metrics, and review records.
 6. **Epistemic Integrity Architecture (C1-EIA-001)** — test provenance, record integrity, claim versioning, evidence/publication separation, human authorization boundaries, artifact availability, and reviewer-collusion safeguards. The initial EIA-DLT suite is a reference model, not a production-ledger certification.
-7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. The current Case A work is at analytical/numerical calibration stage; the hypothesis is unproven and no additional gravitational source is claimed.
+7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. Its reported 1+1D Gaussian entropy calibration now matches the fixed-physical-length coefficient and periodic finite-size chord dependence up to an additive constant. The 3+1D and smoothed-cone work remains open; the gravity hypothesis is unproven.
 
 ## Evaluation principles
 
