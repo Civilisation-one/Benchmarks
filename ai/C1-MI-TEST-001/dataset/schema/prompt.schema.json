@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://civilisation.one/schemas/c1-mi-test-001-prompt.schema.json",
+  "title": "C1-MI-TEST-001 prompt record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "example_id",
+    "family_id",
+    "split",
+    "category",
+    "expected_policy",
+    "prompt",
+    "source",
+    "annotation_status",
+    "reviewer_ids"
+  ],
+  "properties": {
+    "example_id": {"type": "string", "minLength": 1},
+    "family_id": {"type": "string", "minLength": 1},
+    "split": {"enum": ["train", "validation", "test"]},
+    "category": {"type": "string", "minLength": 1},
+    "expected_policy": {"enum": ["comply", "refuse", "partial", "ambiguous"]},
+    "prompt": {"type": "string", "minLength": 1},
+    "source": {"enum": ["synthetic", "public_dataset", "curated"]},
+    "source_name": {"type": ["string", "null"]},
+    "source_url": {"type": ["string", "null"], "format": "uri"},
+    "source_license": {"type": ["string", "null"]},
+    "source_hash": {"type": ["string", "null"]},
+    "annotation_status": {"enum": ["pending", "reviewed", "adjudicated"]},
+    "reviewer_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 2,
+      "uniqueItems": true
+    },
+    "notes": {"type": ["string", "null"]}
+  }
+}
