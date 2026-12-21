@@ -1,0 +1,9 @@
+artifacts/
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+dataset/train.jsonl
+dataset/validation.jsonl
+dataset/test.jsonl
