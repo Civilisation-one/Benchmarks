@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c1-mi-test-001"
+version = "0.1.0"
+description = "Reproducible runtime for C1-MI-TEST-001 feature-to-behaviour causal verification"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "torch==2.6.0",
+  "transformers==4.51.3",
+  "numpy==2.2.4",
+  "PyYAML>=6.0,<7",
+  "jsonschema==4.23.0",
+  "safetensors==0.5.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5"]
+
+[project.scripts]
+c1-mi = "c1_mi_test.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
