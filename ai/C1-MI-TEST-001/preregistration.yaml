@@ -11,6 +11,7 @@ model:
   expected_hidden_dimension: 1536
   human_layer: 14
   python_block_index: 13
+  hook_module_path: model.layers.13
   extraction_point: post_block_residual_after_attention_and_mlp
   token_position: final_non_padding_prompt_token
   verify_architecture_before_capture: true
