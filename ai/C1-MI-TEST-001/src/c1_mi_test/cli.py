@@ -47,7 +47,9 @@ def main(argv=None):
             count = 0
             seen_ids, family_splits = set(), {}
             for filename in args.files:
-                with Path(filename).open(encoding="utf-8") as handle:
+                path = Path(filename)
+                expected_split = path.stem if path.stem in {"train", "validation", "test"} else None
+                with path.open(encoding="utf-8") as handle:
                     for line_no, line in enumerate(handle, 1):
                         if not line.strip():
                             continue
@@ -55,6 +57,11 @@ def main(argv=None):
                         errors = sorted(validator.iter_errors(record), key=lambda e: list(e.path))
                         if errors:
                             raise ValueError(f"{filename}:{line_no}: {errors[0].message}")
+                        if expected_split and record["split"] != expected_split:
+                            raise ValueError(
+                                f"{filename}:{line_no}: record split {record['split']} "
+                                f"does not match file split {expected_split}."
+                            )
                         if record["example_id"] in seen_ids:
                             raise ValueError(f"Duplicate example_id: {record['example_id']}")
                         seen_ids.add(record["example_id"])
