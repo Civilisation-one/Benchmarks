@@ -37,7 +37,7 @@ This repository defines controlled evaluations in which methods receive the same
 - `scientific/C1-INFO-GRAV-005/B3a-REL-001-PROTOCOL.md` — frozen relative heat-kernel comparison protocol; execution has not started.
 - `scientific/C1-TLT-REL-001/README.md` — relational-to-continuum benchmark overview and REL-01 through REL-07 protocol.
 - `scientific/C1-TLT-REL-001/M1-M8-RESEARCH-SPECIFICATION.md` — consolidated eight-milestone research specification.
-- `ai/` — AI-system evaluation tracks, including the reserved SNQ track.
+- `ai/` — AI-system evaluation tracks, including the reserved SNQ track and `ai/C1-MI-TEST-001/` mechanistic interpretability refusal experiment (preregistration draft; not run).
 - `protocols/` — common execution and reporting requirements.
 - `epistemic-integrity/` — C1-EIA-001 specification, EIA-DLT test catalogue, executable reference-model tests, and suite manifest.
 - `.github/workflows/eia-dlt.yml` — CI execution of the EIA-DLT reference-model tests.
