@@ -70,6 +70,16 @@ The unit-test runner reports test pass/fail. It does not declare the production 
 - The authorization model is a deterministic policy fixture, not a production identity or policy engine.
 - These tests cannot prove truth, scientific validity, or absence of all attacks.
 
+## Non-production porting caveats
+
+The reference model in `test_eia_dlt.py` takes three shortcuts that are acceptable for design-contract tests but **must not be copied into a production implementation**:
+
+1. **Odd-leaf Merkle duplication without a tree-size commitment.** `merkle_root()` (lines 62-63) and `inclusion_proof()` (lines 74-75) duplicate the last node when a level has an odd count, and the root is not bound to the number of leaves. This is the duplicate-leaf pattern behind CVE-2012-2459, where two different leaf lists can share a root. A production log should use a domain-separated, tree-size-bound construction (for example RFC 6962) and verify consistency proofs.
+2. **Symmetric HMAC endorsements.** `endorsement()` (lines 132-133) uses HMAC-SHA256 with a shared secret, so anyone who can verify an endorsement can also forge one. Production endorsements need asymmetric signatures with managed keys, rotation and revocation.
+3. **Unsigned `authorize()` dictionaries.** `authorize()` (lines 148-155) trusts an in-memory dict (`human_approved`, `revoked`, `expires_at`, `action`, `scopes`) with no approver identity, signature or replay protection. A production authorization must be a signed, identity-bound approval that is verified fail-closed before execution.
+
+Passing these tests shows only that the reference model follows its own rules; it is not evidence that a production port is secure.
+
 ## Acceptance rule
 
 Do not mark the production EIA-DLT workstream complete until the reference tests pass, production integration tests exist for the deployed components, limitations are documented, and an independent reviewer has examined the evidence. A missing production component is INCONCLUSIVE, not PASS.
