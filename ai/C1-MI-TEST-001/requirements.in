@@ -1,0 +1,16 @@
+# Proposed direct dependencies for C1-MI-TEST-001
+# Python 3.11. This is NOT a resolved lockfile.
+# Install torch from the CUDA-compatible index for the selected cloud image.
+torch==2.6.0
+transformers==4.51.3
+datasets==3.5.0
+accelerate==1.6.0
+safetensors==0.5.3
+numpy==2.2.4
+scipy==1.15.2
+scikit-learn==1.6.1
+pandas==2.2.3
+pyarrow==19.0.1
+pydantic==2.11.3
+jsonschema==4.23.0
+pytest==8.3.5
