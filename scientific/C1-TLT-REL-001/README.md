@@ -193,3 +193,20 @@ Recommended sequence:
 5. Only then specify propagation and causal/Lorentzian extensions.
 
 **Current status:** PROPOSED / NOT RUN. No numerical results, physical conclusions, or PASS claims are asserted.
+
+## M1–M8 research programme
+
+The broader TLT relational-foundations programme is consolidated in [M1–M8 Research Specification](M1-M8-RESEARCH-SPECIFICATION.md).
+
+The eight milestones are:
+
+1. **M1 — Relational primitives:** typed elements, relations, attributes, admissible transformations and representation invariance.
+2. **M2 — Metric emergence:** declared graph-distance constructions, metric proofs, scale ambiguity and directed/disconnected controls.
+3. **M3 — Topology and continuity:** metric-induced topology, finite-space discreteness, continuum convergence and field regularity.
+4. **M4 — Curvature:** declared discrete estimators, flat/spherical/negative-curvature controls, Gauss–Bonnet and refinement convergence.
+5. **M5 — Dynamics and time:** state change, event ordering, operational clocks, reversibility, irreversibility and relativistic proper time.
+6. **M6 — Physical correspondence:** recovery of established geometric, dynamical and causal structures without circular assumptions.
+7. **M7 — Physical laws:** relational actions, symmetries, conservation quantities and independently testable predictions.
+8. **M8 — Quantum structure:** Hilbert spaces, complex amplitudes, interference, entanglement, Bell correlations, Born probabilities and measurement.
+
+**Programme status:** PROPOSED / NOT RUN. The milestone descriptions are research specifications, not evidence of implementation, execution, independent verification or physical validation. The existing REL-01 through REL-07 protocol remains the detailed discrete-to-continuum benchmark scope; M1–M8 broadens the research register and does not change the status of its tests.
