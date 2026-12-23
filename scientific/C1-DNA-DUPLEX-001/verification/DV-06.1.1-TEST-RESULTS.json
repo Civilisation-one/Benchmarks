@@ -1,0 +1,19 @@
+{
+  "benchmark": "C1-DNA-DUPLEX-001",
+  "verification": "DV-06.1.1",
+  "status": "NOT RUN",
+  "implementation": "dv06_h4_corrected.py",
+  "synthetic_self_test": {
+    "status": "NOT RUN",
+    "command": "python dv06_h4_corrected.py --self-test"
+  },
+  "biological_analysis": {
+    "status": "NOT RUN",
+    "reason": "No frozen independent dataset, source-to-code reconciliation, or preregistered holdout execution is recorded."
+  },
+  "claim_status": {
+    "30_codon_invariant": "NOT VALIDATED",
+    "H4_corrected_estimand": "SPECIFIED",
+    "biological_mechanism": "NOT TESTED"
+  }
+}
