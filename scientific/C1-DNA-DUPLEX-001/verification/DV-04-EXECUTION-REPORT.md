@@ -1,7 +1,7 @@
-# C1-DNA-DUPLEX-001 \u2014 DV-04 Execution Record
+# C1-DNA-DUPLEX-001 — DV-04 Execution Record
 
 **Title:** Exhaustive Reverse-Complement Orbit and Channel-Count Verification  
-**Status:** PASS (orbit structure); 56-channel claim UNRESOLVED \u2014 INSUFFICIENT DEFINITION  
+**Status:** PASS (orbit structure); 56-channel claim UNRESOLVED — INSUFFICIENT DEFINITION  
 **Execution date:** 2026-12-23  
 **Python version:** 3.12  
 **Dependencies:** standard library only (itertools, json, csv)  
@@ -27,17 +27,17 @@ Independently verify the reverse-complement orbit structure of all 64 DNA codons
 | Orbit coverage | 64/64 | 64/64 | PASS |
 | DV-02 consistency | PASS | PASS | PASS |
 | DV-03 consistency | PASS | PASS | PASS |
-| 56-channel reconstruction | Explicit or UNRESOLVED | UNRESOLVED \u2014 INSUFFICIENT DEFINITION | UNRESOLVED |
+| 56-channel reconstruction | Explicit or UNRESOLVED | UNRESOLVED — INSUFFICIENT DEFINITION | UNRESOLVED |
 
 ## Orbit structure
 
-The reverse-complement map (direct and matching the DV-02 formula rho(c) = -R c + 3\u00b71 mod 4) is a fixed-point-free involution. It partitions the 64 codons into exactly 32 disjoint orbits of size 2. This is consistent with the permutation matrix properties established in DV-03 (P^2 = I, no 1-cycles).
+The reverse-complement map (direct and matching the DV-02 formula rho(c) = -R c + 3·1 mod 4) is a fixed-point-free involution. It partitions the 64 codons into exactly 32 disjoint orbits of size 2. This is consistent with the permutation matrix properties established in DV-03 (P^2 = I, no 1-cycles).
 
 ## 56-channel claim
 
 Search of the available protocol (C1-DNA-DUPLEX-001-PROTOCOL.md) and supplied source material in this repository found no explicit definition of a "channel" that would allow mathematical reconstruction of a 56-channel representation from the codon/orbit structure alone.
 
-External literature (e.g., the Double-Stranded Codon Torus papers) defines a joint sense-antisense channel via the fibration alpha_dup(c) = (alpha(c), alpha(rho(c))), claiming 48 singletons + 8 doublets = 56. However, that definition is not present or reproducible from the protocol and materials supplied for this DV-04 execution. Per instructions: do not force the calculation to produce 56. Status: UNRESOLVED \u2014 INSUFFICIENT DEFINITION.
+External literature (e.g., the Double-Stranded Codon Torus papers) defines a joint sense-antisense channel via the fibration alpha_dup(c) = (alpha(c), alpha(rho(c))), claiming 48 singletons + 8 doublets = 56. However, that definition is not present or reproducible from the protocol and materials supplied for this DV-04 execution. Per instructions: do not force the calculation to produce 56. Status: UNRESOLVED — INSUFFICIENT DEFINITION.
 
 ## Interpretation
 
