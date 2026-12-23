@@ -1,0 +1,44 @@
+{
+  "benchmark": "C1-DNA-DUPLEX-001",
+  "test": "DV-03",
+  "encoding": {
+    "alphabet_order": "ACGT",
+    "mapping": {
+      "A": 0,
+      "C": 1,
+      "G": 2,
+      "T": 3
+    }
+  },
+  "matrix_convention": "P[row, column] = 1 iff row codon = reverse_complement(column codon)",
+  "dimension": [
+    64,
+    64
+  ],
+  "entries": "exact integers 0 or 1",
+  "checks": {
+    "each_row_sum_is_one": true,
+    "each_column_sum_is_one": true,
+    "P_squared_equals_identity": true,
+    "P_transpose_equals_P": true,
+    "all_plus_basis_vectors_verified": 32,
+    "all_minus_basis_vectors_verified": 32
+  },
+  "fixed_points": 0,
+  "transposition_pairs": 32,
+  "eigenvalues": {
+    "+1": 32,
+    "-1": 32
+  },
+  "rank_over_Q": 64,
+  "trace": 0,
+  "determinant": 1,
+  "minimal_polynomial_over_Q": "x^2 - 1",
+  "characteristic_polynomial_over_Q": "(x - 1)^32 (x + 1)^32",
+  "eigenspace_bases": {
+    "construction": "For each disjoint pair (a,b), plus vector e_a+e_b and minus vector e_a-e_b.",
+    "plus_dimension": 32,
+    "minus_dimension": 32
+  },
+  "status": "PASS"
+}
