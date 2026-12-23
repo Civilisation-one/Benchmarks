@@ -16,6 +16,7 @@ This repository defines controlled evaluations in which methods receive the same
 6. **Epistemic Integrity Architecture (C1-EIA-001)** — test provenance, record integrity, claim versioning, evidence/publication separation, human authorization boundaries, artifact availability, and reviewer-collusion safeguards. The initial EIA-DLT suite is a reference model, not a production-ledger certification.
 7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. Its reported 1+1D Gaussian entropy calibration matches the fixed-physical-length coefficient and periodic finite-size chord dependence up to an additive constant. The 3+1D and smoothed-cone work remains open; the gravity hypothesis is unproven.
 8. **C1-TLT-REL-001** — test specified relational graph sequences for metric, topological, spectral, curvature, field-energy, dynamical and quantum-structure correspondence. The M1–M8 programme is proposed and not run; it does not claim that physical spacetime, time or quantum mechanics has been derived.
+9. **C1-DNA-DUPLEX-001** — independently test proposed double-stranded codon information and sequential-DNA claims, separating algebraic validity, statistical evidence, and biological mechanism. Protocol proposed; not run or validated.
 
 ## Evaluation principles
 
