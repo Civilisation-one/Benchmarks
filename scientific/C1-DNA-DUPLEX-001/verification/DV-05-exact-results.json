@@ -1,0 +1,36 @@
+{
+  "benchmark": "C1-DNA-DUPLEX-001",
+  "test": "DV-05",
+  "status": {
+    "group_action_definition": "INCONCLUSIVE (protocol does not uniquely specify; two plausible actions tested)",
+    "representation_validity": "PASS (for both candidate actions)",
+    "projector_decomposition": "PASS",
+    "proposed_dimension_claim": "PASS (under T/R action); FAIL (under independent coordinate action)",
+    "biological_interpretation": "NOT TESTED"
+  },
+  "state_space": {
+    "definition": "X = C × C, ordered pairs of codons (transitions)",
+    "cardinality": 4096,
+    "vector_space": "Q^X, dim 4096"
+  },
+  "candidate_actions": {
+    "independent_coordinate": {
+      "g1": "(c1, c2) -> (rho(c1), c2)",
+      "g2": "(c1, c2) -> (c1, rho(c2))",
+      "fixed_points": {"e": 4096, "g1": 0, "g2": 0, "g12": 0},
+      "projector_ranks": {"++": 1024, "+-": 1024, "-+": 1024, "--": 1024},
+      "matches_proposed": false
+    },
+    "transpose_reverse_complement": {
+      "T": "(u, v) -> (v, u)",
+      "R": "(u, v) -> (rho(v), rho(u))",
+      "S": "T o R",
+      "fixed_points": {"I": 4096, "T": 64, "R": 64, "S": 0},
+      "projector_ranks": {"++": 1056, "+-": 1024, "-+": 1024, "--": 992},
+      "matches_proposed": true,
+      "orbit_distribution": {"size_2": 64, "size_4": 992, "total_orbits": 1056}
+    }
+  },
+  "proposed_dimensions": [1056, 1024, 1024, 992],
+  "notes": "Protocol DV-05 requires reconstruction of a Klein-four action on the 4096-dimensional transition space but does not uniquely define the generators. The independent coordinate-wise reverse-complement action (justified by DV-02/DV-04) yields equal ranks 1024. The transpose + reverse-complement action on ordered pairs (appearing in related external literature) exactly yields the proposed 1056/1024/1024/992 split. Both actions satisfy the group axioms. No biological claim is tested."
+}
