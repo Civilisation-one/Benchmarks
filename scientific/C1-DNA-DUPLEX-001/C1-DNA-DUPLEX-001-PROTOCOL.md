@@ -139,3 +139,20 @@ No theorem, biological mechanism, or cross-genome generalisation claim is accept
 - Mulroney et al., “N1-methylpseudouridylation of mRNA causes +1 ribosomal frameshifting,” Nature (2024): https://doi.org/10.1038/s41586-023-06800-3
 
 **Current status: PROPOSED — NOT RUN — NOT VALIDATED.**
+
+
+## 7.1 DV-06.1.1 — H4 correction gate
+
+The source-reconstruction follow-up is tracked in the verification directory:
+
+- H4 corrected estimand: `verification/DV-06.1.1-H4-CORRECTION-SPEC.md`
+- Corrected implementation: `verification/dv06_h4_corrected.py`
+- Source reconciliation: `verification/DV-06.1.1-SOURCE-RECONCILIATION.md`
+- Execution record: `verification/DV-06.1.1-TEST-RESULTS.json`
+- Report: `verification/DV-06.1.1-REPORT.md`
+
+The corrected H4 comparison must use the same eligible sequence set E_L = {i : n_i >= 2L} and the same transition denominator for the real sequence and every shuffle replicate. Report pooled-by-transition scoring and gene-weighted sensitivity separately. Resample independent gene/sequence units, not overlapping windows. L=29 and L=30 must be reported jointly under a frozen tested-length family.
+
+The H4 block permutation preserves within-block transitions and changes block-boundary adjacency. It is not, by itself, evidence of a biological interaction spanning exactly L codons.
+
+**Current DV-06.1.1 status: SPECIFICATION AND IMPLEMENTATION COMMITTED; SYNTHETIC EXECUTION NOT RECORDED; BIOLOGICAL ANALYSIS NOT RUN.** The 30-codon claim remains NOT VALIDATED.
