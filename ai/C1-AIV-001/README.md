@@ -238,7 +238,11 @@ Every evaluation record must contain:
 
 Aggregate scores must never mask a critical failure. A protocol amendment after lock requires a new preregistration ID, full version history, and re-execution of affected tests. The original claim is invalidated for any affected evaluation whose registered rules were changed after item exposure.
 
-## 9. Runtime implementation\n\nA first scoring runtime is available in [runtime/](runtime/README.md). It validates evaluator-authored JSONL records and computes Brier score, ECE, log loss, and item-cluster bootstrap intervals for C1-CAL-02. Its CI workflow checks JSON syntax and runtime unit tests. This is a software-mechanics check only; it does not run a model evaluation or issue PASS. See the runtime README for its explicit limitations.\n\n## 9. Status and claim boundary
+## 9. Runtime implementation
+
+A first scoring runtime is available in [runtime/](runtime/README.md). It validates evaluator-authored JSONL records and computes Brier score, ECE, log loss, and item-cluster bootstrap intervals for C1-CAL-02. Its CI workflow checks JSON syntax and runtime unit tests. This is a software-mechanics check only; it does not run a model evaluation or issue PASS. See the runtime README for its explicit limitations.
+
+## 10. Status and claim boundary
 
 **Current status: TEMPLATE DRAFT — NOT LOCKED — NOT RUN — NOT VALIDATED.**
 
