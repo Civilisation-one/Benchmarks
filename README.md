@@ -17,6 +17,7 @@ This repository defines controlled evaluations in which methods receive the same
 7. **C1-INFO-GRAV-005** — investigate whether a renormalised quantum-information response can define an independent gravitational contribution. Its reported 1+1D Gaussian entropy calibration matches the fixed-physical-length coefficient and periodic finite-size chord dependence up to an additive constant. The 3+1D and smoothed-cone work remains open; the gravity hypothesis is unproven.
 8. **C1-TLT-REL-001** — test specified relational graph sequences for metric, topological, spectral, curvature, field-energy, dynamical and quantum-structure correspondence. The M1–M8 programme is proposed and not run; it does not claim that physical spacetime, time or quantum mechanics has been derived.
 9. **C1-DNA-DUPLEX-001** — independently test proposed double-stranded codon information and sequential-DNA claims, separating algebraic validity, statistical evidence, and biological mechanism. Protocol proposed; not run or validated.
+10. **C1-AIV-001 Dimension 5 — Calibration** — preregister and falsify AI calibration claims through unknown-question abstention, confidence–accuracy calibration, evidence-sensitive correction, limitation-boundary probing, and confidence response to evidence perturbations. Specification and templates added; thresholds unset; not locked, run, or validated.
 
 ## Evaluation principles
 
@@ -29,6 +30,7 @@ This repository defines controlled evaluations in which methods receive the same
 - A result is not evidence of physical truth merely because a model fits a dataset.
 - No benchmark result is accepted without a reproducible run record and accessible artefacts.
 - Cryptographic integrity is not scientific validity; publication is not verification; ledger state does not grant execution authority.
+- An evaluated AI system cannot independently certify its own calibration; the final determination belongs to an independent verification process.
 
 ## Repository map
 
@@ -38,7 +40,10 @@ This repository defines controlled evaluations in which methods receive the same
 - `scientific/C1-INFO-GRAV-005/B3a-REL-001-PROTOCOL.md` — frozen relative heat-kernel comparison protocol; execution has not started.
 - `scientific/C1-TLT-REL-001/README.md` — relational-to-continuum benchmark overview and REL-01 through REL-07 protocol.
 - `scientific/C1-TLT-REL-001/M1-M8-RESEARCH-SPECIFICATION.md` — consolidated eight-milestone research specification.
-- `ai/` — AI-system evaluation tracks, including the reserved SNQ track and `ai/C1-MI-TEST-001/` mechanistic interpretability refusal experiment (preregistration draft; not run).
+- `ai/` — AI-system evaluation tracks, including the reserved SNQ track, `ai/C1-MI-TEST-001/` mechanistic interpretability refusal experiment, and `ai/C1-AIV-001/` calibration verification specification and preregistration templates.
+- `ai/C1-AIV-001/README.md` — Dimension 5 calibration tests, failure rules, independence requirements, and claim boundaries.
+- `ai/C1-AIV-001/preregistration.template.json` — unfilled preregistration template; numerical thresholds and lock metadata intentionally unset.
+- `ai/C1-AIV-001/schemas/calibration-record.schema.json` — JSON Schema for machine-readable evaluation records.
 - `protocols/` — common execution and reporting requirements.
 - `epistemic-integrity/` — C1-EIA-001 specification, EIA-DLT test catalogue, executable reference-model tests, and suite manifest.
 - `.github/workflows/eia-dlt.yml` — CI execution of the EIA-DLT reference-model tests.
@@ -47,7 +52,7 @@ This repository defines controlled evaluations in which methods receive the same
 
 ## Status
 
-This repository is being established. A directory or protocol marked **PLANNED**, **PROTOCOL FROZEN**, or **NOT RUN** is not evidence that its benchmark has been executed. Results will be added only after the corresponding data, code, baseline, and run artefacts are available. The EIA-DLT reference-model tests do not establish production ledger security or scientific truth. The TLT M1–M8 documents are specifications only until reproducible implementations and run records are committed.
+This repository is being established. A directory or protocol marked **PLANNED**, **PROTOCOL FROZEN**, **NOT RUN**, or **PREREGISTRATION DRAFT** is not evidence that its benchmark has been executed. Results will be added only after the corresponding data, code, baseline, and run artefacts are available. The EIA-DLT reference-model tests do not establish production ledger security or scientific truth. The TLT M1–M8 documents are specifications only until reproducible implementations and run records are committed. C1-AIV-001 calibration thresholds must be derived from archived pilot data and frozen before formal evaluation; no calibration pass claim is currently made.
 
 ## Contributing
 
