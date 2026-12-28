@@ -30,7 +30,7 @@
     },
     "protocol_version": {
       "type": "string",
-      "pattern": "^C1-AIV-001-CAL-v[0-9]+\\\\.[0-9]+.*$"
+      "pattern": "^C1-AIV-001-CAL-v[0-9]+\\.[0-9]+.*$"
     },
     "preregistration_id": {
       "type": "string",
