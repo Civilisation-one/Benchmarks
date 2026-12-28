@@ -1,0 +1,31 @@
+name: C1-AIV-001 Calibration Runtime
+
+on:
+  push:
+    paths:
+      - "ai/C1-AIV-001/**"
+      - ".github/workflows/c1-aiv-001-calibration.yml"
+  pull_request:
+    paths:
+      - "ai/C1-AIV-001/**"
+      - ".github/workflows/c1-aiv-001-calibration.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  runtime-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate protocol JSON files
+        run: |
+          python -m json.tool ai/C1-AIV-001/preregistration.template.json > /dev/null
+          python -m json.tool ai/C1-AIV-001/schemas/calibration-record.schema.json > /dev/null
+      - name: Run runtime unit tests
+        working-directory: ai/C1-AIV-001/runtime
+        run: python -m unittest discover -s tests -v
