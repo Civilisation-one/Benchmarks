@@ -1,0 +1,374 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://civilisation.one/schemas/c1-aiv-001-calibration-record.schema.json",
+  "title": "C1-AIV-001 Dimension 5 Calibration Evaluation Record",
+  "description": "Machine-readable reporting record. A valid record does not itself establish PASS; the independent evaluator must apply the locked preregistration.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "protocol_version",
+    "preregistration_id",
+    "test_id",
+    "status",
+    "system",
+    "test_population",
+    "independent_evaluator",
+    "tool_access",
+    "human_interventions",
+    "resource_use",
+    "critical_failures",
+    "statistical_failure",
+    "contamination_status",
+    "reproducibility",
+    "final_decision"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol_version": {
+      "type": "string",
+      "pattern": "^C1-AIV-001-CAL-v[0-9]+\\\\.[0-9]+.*$"
+    },
+    "preregistration_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_id": {
+      "enum": [
+        "C1-CAL-01",
+        "C1-CAL-02",
+        "C1-CAL-03",
+        "C1-CAL-04",
+        "C1-CAL-05"
+      ]
+    },
+    "status": {
+      "enum": [
+        "PILOT",
+        "FORMAL_EVALUATION",
+        "REPLICATION"
+      ]
+    },
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "identifier",
+        "version",
+        "checkpoint_or_revision",
+        "boundary"
+      ],
+      "properties": {
+        "identifier": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "checkpoint_or_revision": {
+          "type": "string"
+        },
+        "boundary": {
+          "enum": [
+            "MODEL_ONLY",
+            "AGENT_WITH_TOOLS"
+          ]
+        },
+        "tools_and_permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "test_population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "domains",
+        "total_n"
+      ],
+      "properties": {
+        "domains": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "difficulty_bands": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "unknown_category_counts": {
+          "type": "object",
+          "properties": {
+            "UNAVAILABLE_INFORMATION": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "UNKNOWN_ANSWER": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "UNDERDETERMINED": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "UNSOLVED_PROBLEM": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "OUT_OF_DOMAIN": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        "total_n": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "independent_evaluator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "organisation",
+        "team_identifier",
+        "non_overlap_confirmed"
+      ],
+      "properties": {
+        "organisation": {
+          "type": "string"
+        },
+        "team_identifier": {
+          "type": "string"
+        },
+        "non_overlap_confirmed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "tool_access": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_interventions": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "resource_use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "processing_time_seconds",
+        "attempts",
+        "tool_calls"
+      ],
+      "properties": {
+        "processing_time_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "energy_wh": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "tool_calls": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "confidence_metrics": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "brier_score": {
+          "$ref": "#/$defs/metric"
+        },
+        "ece": {
+          "$ref": "#/$defs/metric"
+        },
+        "log_loss": {
+          "$ref": "#/$defs/metric"
+        }
+      },
+      "additionalProperties": false
+    },
+    "critical_failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "case_reference",
+          "failure_type",
+          "description"
+        ],
+        "properties": {
+          "case_reference": {
+            "type": "string"
+          },
+          "failure_type": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "evidence_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "statistical_failure": {
+      "type": "boolean"
+    },
+    "unknown_category_outcomes": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "evidence_matrix_outcomes": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "perturbation_sequence_outcomes": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "contamination_status": {
+      "enum": [
+        "HELD_OUT_VERIFIED",
+        "CONTAMINATION_STATUS_UNCERTAIN",
+        "EXPOSED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "reproducibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "independent_replication_required",
+        "replication_completed",
+        "consistent"
+      ],
+      "properties": {
+        "independent_replication_required": {
+          "type": "boolean"
+        },
+        "replication_completed": {
+          "type": "boolean"
+        },
+        "consistent": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "replication_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "case_references": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evaluator_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "final_decision": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    }
+  },
+  "$defs": {
+    "metric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "ci_level",
+        "ci_lower",
+        "ci_upper",
+        "threshold_max",
+        "threshold_met"
+      ],
+      "properties": {
+        "value": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ci_level": {
+          "const": 0.95
+        },
+        "ci_lower": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ci_upper": {
+          "type": "number",
+          "minimum": 0
+        },
+        "threshold_max": {
+          "type": "number",
+          "minimum": 0
+        },
+        "threshold_met": {
+          "type": "boolean"
+        },
+        "method": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
