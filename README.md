@@ -18,6 +18,7 @@ This repository defines controlled evaluations in which methods receive the same
 8. **C1-TLT-REL-001** — test specified relational graph sequences for metric, topological, spectral, curvature, field-energy, dynamical and quantum-structure correspondence. The M1–M8 programme is proposed and not run; it does not claim that physical spacetime, time or quantum mechanics has been derived.
 9. **C1-DNA-DUPLEX-001** — independently test proposed double-stranded codon information and sequential-DNA claims, separating algebraic validity, statistical evidence, and biological mechanism. Protocol proposed; not run or validated.
 10. **C1-AIV-001 Dimension 5 — Calibration** — preregister and falsify AI calibration claims through unknown-question abstention, confidence–accuracy calibration, evidence-sensitive correction, limitation-boundary probing, and confidence response to evidence perturbations. Specification and templates added; thresholds unset; not locked, run, or validated.
+11. **C1-CONSCIOUSNESS-001** — multidimensional, evidence-based consciousness research. Defines separate conscious-state, cognitive/neural-dynamics, and agency/temporal-integration profiles; specifies PCI and PCIst as distinct neural-complexity estimators, with estimator-specific calibration, sham controls, out-of-sample validation, and explicit limits on sentience inference. Research specification v0.1 only; not preregistered, run, or validated.
 
 ## Evaluation principles
 
@@ -39,6 +40,7 @@ This repository defines controlled evaluations in which methods receive the same
 - `scientific/` — reference constants, symbolic regression, cosmology, C1-INFO-GRAV-005 and C1-TLT-REL-001.
 - `scientific/C1-INFO-GRAV-005/B3a-REL-001-PROTOCOL.md` — frozen relative heat-kernel comparison protocol; execution has not started.
 - `scientific/C1-TLT-REL-001/README.md` — relational-to-continuum benchmark overview and REL-01 through REL-07 protocol.
+- `scientific/C1-CONSCIOUSNESS-001/README.md` — multidimensional consciousness research specification, including PCI/PCIst methods, experimental controls, null hypotheses, reporting requirements, and claim boundaries.
 - `scientific/C1-TLT-REL-001/M1-M8-RESEARCH-SPECIFICATION.md` — consolidated eight-milestone research specification.
 - `ai/` — AI-system evaluation tracks, including the reserved SNQ track, `ai/C1-MI-TEST-001/` mechanistic interpretability refusal experiment, and `ai/C1-AIV-001/` calibration verification specification and preregistration templates.
 - `ai/C1-AIV-001/README.md` — Dimension 5 calibration tests, failure rules, independence requirements, and claim boundaries.
